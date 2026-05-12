@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    
+    <!-- CSS: Define los colores y el diseño -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #007bff;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML: Estructura el contenido -->
+    <h1>¡Hola, Mundo!</h1>
+    <p>Este es un ejemplo de una página web básica con HTML, CSS y JavaScript.</p>
+    
+    <button id="miBoton">Haz clic aquí</button>
+
+    <!-- JavaScript: Añade la interactividad -->
+    <script>
+        const boton = document.getElementById('miBoton');
+        boton.addEventListener('click', () => {
+            alert('¡Gracias por hacer clic!');
+        });
+    </script>
+
+</body>
+</html>
